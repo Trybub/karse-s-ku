@@ -23,3 +23,10 @@ python hello.py
 - 用 f-string 把变量放进提示文字
 
 这是一个入门练习版本。输入年龄或分数时，请输入整数。
+
+## 学习进度
+
+- `hello.py`：第一个练习，输入输出、条件判断、循环和平均分。
+- `scores_helper.py`：使用列表、`input()`、`int()`、`range()` 和 `append()` 收集三个分数并计算平均分。
+
+运行列表练习时，在终端执行 `python scores_helper.py`，依次输入三个整数。
